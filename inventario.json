@@ -1,0 +1,32 @@
+{
+    "111": {
+        "nombre": "LITRO DE LECHE",
+        "cantidad": 10,
+        "precio": 1.25
+    },
+    "222": {
+        "nombre": "MARGARINA GIRASOL 250 ML",
+        "cantidad": 25,
+        "precio": 2.0
+    },
+    "333": {
+        "nombre": "SAL KILO",
+        "cantidad": 10,
+        "precio": 3.0
+    },
+    "444": {
+        "nombre": "DETERGENTE FLORAL 1 KG",
+        "cantidad": 40,
+        "precio": 3.0
+    },
+    "555": {
+        "nombre": "SHAMPOO HERBAL ESENCES 1000 ML",
+        "cantidad": 50,
+        "precio": 6.0
+    },
+    "666": {
+        "nombre": "ACONDICIONADOR HERBAL ESENCES 500 ML",
+        "cantidad": 35,
+        "precio": 6.0
+    }
+}
